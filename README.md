@@ -24,12 +24,14 @@ See repositoorium sisaldab minu DACA õppeprojekte ja portfooliot.
 
 ### Week 2: SQL Andmete Puhastamine
 - Duplikaatide leidmine (GROUP BY, HAVING, ROW_NUMBER)
-- NULL väärtuste käsitlemine (IS NULL, COALESCE) ja 
+- NULL väärtuste käsitlemine (IS NULL, COALESCE)
 - Andmevormingute korrastamine (TRIM, INITCAP, CAST)
 - Puhastamisraport
 
 ### Week 3: SQL Tabelite Ühendamine
-- (tulemas...)
+- Tabelite ühendamine INNER JOIN-iga (PRIMARY KEY, FOREIGN KEY, ON)
+- Puuduvate andmete leidmine LEFT JOIN-iga (LEFT JOIN + WHERE IS NULL, RIGHT JOIN)
+- Mitme tabeli ühendamine (sales + customers + products, GROUP BY, SUM, COUNT)
 
 ### Week 4: SQL Koondamine ja ärinäitajad
 - (tulemas...)

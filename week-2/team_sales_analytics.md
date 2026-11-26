@@ -42,3 +42,7 @@ Leidsin 5116 duplikaati ehk iga kolmas rida oli kordus, mis paisutas müügitulu
 
 - Duplikaadid eemaldada, kuna need moonutavad andmete õigsust.
 - Andmete lõppkuupäevast hilisemad kirjed vajavad edasist käsitlemist, et tagada nende korrektne kasutamine analüüsides. 
+
+## Meeskonna töö
+
+https://github.com/15sigrid/urbanstyle-sales-analytics/blob/main/week-2/README.md 

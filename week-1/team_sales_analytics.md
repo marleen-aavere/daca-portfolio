@@ -36,3 +36,8 @@
 | Tallinn | 5704 | 3801 |
 | Tartu | 2708 | 1791 |
 | Pärnu | 1618 | 1058 |
+
+
+## Meeskonna töö
+
+https://docs.google.com/presentation/d/1OSvAZDeuVsxKY09hgog5AWu8bpQH22dgcPJkZZhqlKk/edit?slide=id.p#slide=id.p

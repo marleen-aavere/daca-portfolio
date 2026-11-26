@@ -7,7 +7,7 @@
 
 ## Mida ma tegin?
 
-### Individual setup
+### Individuaalne
 
 -   NotebookLM-i märkmik **„DACA Õppematerjalid"** loodud, kuhu lisasin
     4 RAG-faili, lõin podcasti ning esitasin küsimusi.

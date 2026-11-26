@@ -8,7 +8,7 @@
 
 ## Mida ma tegin?
 
-### Individual
+### Individuaalne
 
 - NotebookLM märkmikku "DACA Õppematerjalid" lisatud 2 RAG faili juurde, kokku 8 faili ning AI tegi mulle ka teadmiste kontrolli
 ![Notebook](images/Notebook.png)
