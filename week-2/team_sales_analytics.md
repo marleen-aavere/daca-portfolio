@@ -27,6 +27,19 @@
 | Kuupäevad pärast andmete lõppu | 50 | Kuupäev > 2025-02-28 (märgi, ära kustuta) |
 | **Kokku** | **6653** | |
 
+## Failid
+
+| Fail | Sisu |
+| --- | --- |
+| [`W2_Grupitöö`](W2_Grupitöö) | Roll A päringud koos tulemustega |
+| [`rollA_testkoopia.png`](images/rollA_testkoopia.png) | Testkoopia loomine |
+| [`rollA_duplikaadid.png`](images/rollA_duplikaadid.png) | Duplikaatide leidmine |
+| [`rollA_ridade_arv.png`](images/rollA_ridade_arv.png) | Duplikaatsete ridade arv |
+| [`rollA_NULLväärtused.png`](images/rollA_NULLväärtused.png) | NULL väärtused kriitilistes väljades |
+| [`rollA_tuleviku_kuupäevad.png`](images/rollA_tuleviku_kuupäevad.png) | Kontrolli kuupäevade formaati — kas on tuleviku kuupäevi? |
+| [`rollA_kuupäevad.png`](images/rollA_kuupäevad.png) | Kuupäevad pärast andmete lõppu |
+| [`rollA_puhastamisraport.png`](images/rollA_puhastamisraport.png) | Puhastamisraport |
+
 ### Teostatud puhastamine
 - Eemaldasin duplikaadid, mille järel jäi alles 10 118 unikaalset rida.
 - Analüüsisin puuduvaid customer_id väärtusi ning tuvastasin, et tegemist on külalisostudega, mitte andmeveaga. Peale puhastamist jäi alles 988 rida.

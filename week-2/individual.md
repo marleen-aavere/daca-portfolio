@@ -11,11 +11,12 @@
 ### Individuaalne
 
 - NotebookLM märkmikku "DACA Õppematerjalid" lisatud 2 RAG faili juurde, kokku 8 faili ning AI tegi mulle ka teadmiste kontrolli
-![Notebook](images/Notebook.png)
-- Harjutused duplikaatide tuvastamisel — kuidas `GROUP BY` + `HAVING` ja `ROW_NUMBER()` aitavad leida topeltridu
+[`Notebook`](images/Notebook.png)
+- Harjutused duplikaatide tuvastamisel — kuidas `GROUP BY` + `HAVING` ja `ROW_NUMBER()` aitavad leida topeltridu 
 - Harjutused NULL väärtuste käsitlemisel — kuidas `IS NULL`, `COALESCE` ja `NULLIF` muudavad puuduvad andmed hallatavaks
 - Harjutused andmeformaatide ühtlustamisel — kuidas `TRIM`, `INITCAP` ja `TO_CHAR` tagavad, et andmed on korrektsed
 - Puhastamisraport Toomasele (duplikaatide raport, NULL väärtuste raport ja formaatide diagnostika)
+- Failid: [`W2_Duplikaatide_tuvastamine.sql`](WW2_Duplikaatide_tuvastamine.sql) , [`W2_NULL_väärtused.sql`](W2_NULL_väärtused.sql) , [`W2_Puhastamisraport_Toomasele.sql`](W2_Puhastamisraport_Toomasele.sql)
 - Lugesin raamatut 'Storytelling with data'
 
 ### Grupitöö (Sales Analytics team)
@@ -25,7 +26,9 @@
 - Leidsin, et customer_id puudub 1487 real ehk ligi 10% müükidest on külalisostud, peale puhastamist jäi 988 rida
 - Leidsin veel, et tuleviku kuupäevi ei leitud (0), kuid 50 kuupäeva on dateeritud pärast andmete lõppu 2025-02-28. Pärast duplikaatide eemaldamist on neid 32
 - Lõin test koopia, puhastasin ja dokumenteerisin kõik muudatused
-![Puhastamine](images/Müügiandmete_puhastamine.png)
+[`Puhastamine`](images/Müügiandmete_puhastamine.png)
+
+Päringud: [`W2_Grupitöö`](W2_Grupitöö)
 
 ## Mida ma õppisin?
 
