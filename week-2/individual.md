@@ -16,7 +16,7 @@
 - Harjutused NULL väärtuste käsitlemisel — kuidas `IS NULL`, `COALESCE` ja `NULLIF` muudavad puuduvad andmed hallatavaks
 - Harjutused andmeformaatide ühtlustamisel — kuidas `TRIM`, `INITCAP` ja `TO_CHAR` tagavad, et andmed on korrektsed
 - Puhastamisraport Toomasele (duplikaatide raport, NULL väärtuste raport ja formaatide diagnostika)
-- Failid: [`W2_Duplikaatide_tuvastamine.sql`](WW2_Duplikaatide_tuvastamine.sql) , [`W2_NULL_väärtused.sql`](W2_NULL_väärtused.sql) , [`W2_Puhastamisraport_Toomasele.sql`](W2_Puhastamisraport_Toomasele.sql)
+- Failid: [`W2_Duplikaatide_tuvastamine.sql`](W2_Duplikaatide_tuvastamine.sql) , [`W2_NULL_väärtused.sql`](W2_NULL_väärtused.sql) , [`W2_Puhastamisraport_Toomasele.sql`](W2_Puhastamisraport_Toomasele.sql)
 - Lugesin raamatut 'Storytelling with data'
 
 ### Grupitöö (Sales Analytics team)

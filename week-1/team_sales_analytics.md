@@ -37,6 +37,20 @@
 | Tartu | 2708 | 1791 |
 | Pärnu | 1618 | 1058 |
 
+## Failid
+
+| Fail | Sisu |
+| --- | --- |
+| [`W1_Grupitöö`](W1_Grupitöö) | Roll D päringud koos tulemustega |
+| [`rollD_müügikanalid_asukohad_makseviisid.png`](images/rollD_müügikanalid_asukohad_makseviisid.png) | Millised müügikanalid, asukohad ja makseviisid on? |
+| [`rollD_müügikanalid.png`](images/rollD_müügikanalid.png) | Milliseid müügikanaleid UrbanStyle kasutab? |
+| [`rollD_asukohad.png`](images/rollD_asukohad.png) | Kus asuvad kõik UrbanStyle poed? |
+| [`rollD_makseviisid.png`](images/rollD_makseviisid.png) | Milliseid makseviise kliendid kasutavad? |
+| [`rollD_tehingud_online.png`](images/rollD_tehingud_online.png) | Leia tehingud, mis on tehtud veebipoe kaudu |
+| [`rollD_tehingud_asukohata.png`](images/rollD_tehingud_asukohata.png) | Leia tehingud ilma asukoha infota. Mitu tehingut on, kus kaupluse asukoht on puudu (NULL)? |
+| [`rollD_tehingudkokku_asukoht.png`](images/rollD_tehingudkokku_asukoht.png) | Loe tehingud kokku iga kaupluse asukoha kohta |
+| [`rollD_onlinevspood_tehingud.png`](images/rollD_onlinevspood_tehingud.png) | Võrdle online vs pood tehingute arvu |
+| [`rollD_sularahamaksed_Tartus.png`](images/rollD_sularahamaksed_Tartus.png) | Kombineeri tingimused: Leia sularahamaksed Tartus |
 
 ## Meeskonna töö
 

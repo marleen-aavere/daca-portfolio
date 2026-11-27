@@ -22,12 +22,15 @@
 - Lisasin NotebookLMi veel 2 RAG faili
 - Lugesin raamatut 'Storytelling with data'
 - Uurisin UrbanStyle'i müügiandmeid Supabase SQL Editor-is
+- Failid: [`W1_DISTINCT_COUNT.sql`](W1_DISTINCT_COUNT.sql) , [`W1_SELECT_1.2.sql`](W1_SELECT_1.2.sql) , [`W1_SELECT_1.3.sql`](W1_SELECT_1.3.sql) , [`W1_WHERE.sql`](W1_WHERE.sql)
 
 ### Grupitöö (Sales Analytics team)
 
 - Roll: Müügikanalite uurija (Sales Dimensions Explorer)
 - Analüüsisin UrbanStyle müügiandmete tabelit SQL päringute abil, uurides müügikanaleid, asukohti ja makseviise
-![Müügikanalid ja asukohad](images/Müügikanalid_asukohad.png)
+[`Müügikanalid ja asukohad`](images/Müügikanalid_asukohad.png)
+
+Päringud: [`W1_Grupitöö`](W1_Grupitöö)
 
 ## Mida ma õppisin
 

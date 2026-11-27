@@ -24,7 +24,7 @@ Minu roll: **Roll B – kadunud kliendid**. Tuvastasin `customers LEFT JOIN sale
 - 72% kadunutest elab Tallinnas (231), Tartus (133) ja Pärnus (70).
 - Ostudeta registreerujate arv kasvas 2024. aasta lõpus järsult: haripunkt 53 kuus (2023. aastal keskmiselt 7).
 - 44 gold-taseme klienti pole midagi ostnud.
-- Andmekvaliteet: tõenäoliselt umbes 22 duplikaati ja 79 kadunud kliendil puudub e-post.
+- Andmekvaliteet: tõenäoliselt andmed sisaldavad duplikaate.
 
 Päringud: [`W3_Grupitöö`](W3_Grupitöö) 
 

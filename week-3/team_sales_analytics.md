@@ -39,6 +39,7 @@ Analüüsisin klientide ja müügi tabeleid LEFT JOIN-iga, et tuvastada kliendid
 ## Soovitused
 - Kontrolli, kuidas lojaalsustasemeid antakse, sest gold-tase peaks tähendama aktiivset klienti.
 - Selgita välja, mis tõi 2024. aasta lõpus palju registreerujaid, kes pole siiani ostnud, ja miks nad ostuni ei jõudnud.
+- Puhastada kliendiandmed (duplikaadid, tühikud ja tähesuurus nimedes), et andmed ei oleks moonutatud.
 
 ## Meeskonna töö
 
