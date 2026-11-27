@@ -26,7 +26,7 @@ Minu roll: **Roll B – kadunud kliendid**. Tuvastasin `customers LEFT JOIN sale
 - 44 gold-taseme klienti pole midagi ostnud.
 - Andmekvaliteet: tõenäoliselt andmed sisaldavad duplikaate.
 
-Päringud: [`W3_Grupitöö`](W3_Grupitöö) 
+Päringud: [`W3_Grupitöö.sql`](W3_Grupitöö.sql) 
 
 ## Mida ma õppisin?
 - INNER JOIN jätab välja read, millel pole vastet (külalisostud kadusid).

@@ -16,7 +16,7 @@ Analüüsisin klientide ja müügi tabeleid LEFT JOIN-iga, et tuvastada kliendid
 
 | Fail | Sisu |
 | --- | --- |
-| [`W3_Grupitöö`](W3_Grupitöö) | Roll B päringud koos tulemustega |
+| [`W3_Grupitöö.sql`](W3_Grupitöö.sql) | Roll B päringud koos tulemustega |
 | [`rollB_1_kliendid.png`](images/rollB_1_kliendid.png) | Kliendid, kes pole kunagi ostnud? |
 | [`rollB_2_kadunud_kliendid.png`](images/rollB_2_kadunud_kliendid.png) | Mitu kadunud klienti on kokku? |
 | [`rollB_3_linnad.png`](images/rollB_3_linnad.png) | Kadunud kliendid linnade kaupa |
@@ -42,5 +42,4 @@ Analüüsisin klientide ja müügi tabeleid LEFT JOIN-iga, et tuvastada kliendid
 - Puhastada kliendiandmed (duplikaadid, tühikud ja tähesuurus nimedes), et andmed ei oleks moonutatud.
 
 ## Meeskonna töö
-
-
+https://docs.google.com/presentation/d/1V4vecJNvkw2XtjDkeAVUFLFo_mmHsj9XPD9e25hJWoQ/edit?slide=id.p1#slide=id.p1

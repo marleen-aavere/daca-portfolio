@@ -31,7 +31,7 @@
 
 | Fail | Sisu |
 | --- | --- |
-| [`W2_Grupitöö`](W2_Grupitöö) | Roll A päringud koos tulemustega |
+| [`W2_Grupitöö.sql`](W2_Grupitöö.sql) | Roll A päringud koos tulemustega |
 | [`rollA_testkoopia.png`](images/rollA_testkoopia.png) | Testkoopia loomine |
 | [`rollA_duplikaadid.png`](images/rollA_duplikaadid.png) | Duplikaatide leidmine |
 | [`rollA_ridade_arv.png`](images/rollA_ridade_arv.png) | Duplikaatsete ridade arv |

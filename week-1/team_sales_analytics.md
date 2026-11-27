@@ -41,7 +41,7 @@
 
 | Fail | Sisu |
 | --- | --- |
-| [`W1_Grupitöö`](W1_Grupitöö) | Roll D päringud koos tulemustega |
+| [`W1_Grupitöö.sql`](W1_Grupitöö.sql) | Roll D päringud koos tulemustega |
 | [`rollD_müügikanalid_asukohad_makseviisid.png`](images/rollD_müügikanalid_asukohad_makseviisid.png) | Millised müügikanalid, asukohad ja makseviisid on? |
 | [`rollD_müügikanalid.png`](images/rollD_müügikanalid.png) | Milliseid müügikanaleid UrbanStyle kasutab? |
 | [`rollD_asukohad.png`](images/rollD_asukohad.png) | Kus asuvad kõik UrbanStyle poed? |

@@ -28,7 +28,7 @@
 - Lõin test koopia, puhastasin ja dokumenteerisin kõik muudatused
 [`Puhastamine`](images/Müügiandmete_puhastamine.png)
 
-Päringud: [`W2_Grupitöö`](W2_Grupitöö)
+Päringud: [`W2_Grupitöö.sql`](W2_Grupitöö.sql)
 
 ## Mida ma õppisin?
 

@@ -30,7 +30,7 @@
 - Analüüsisin UrbanStyle müügiandmete tabelit SQL päringute abil, uurides müügikanaleid, asukohti ja makseviise
 [`Müügikanalid ja asukohad`](images/Müügikanalid_asukohad.png)
 
-Päringud: [`W1_Grupitöö`](W1_Grupitöö)
+Päringud: [`W1_Grupitöö.sql`](W1_Grupitöö.sql)
 
 ## Mida ma õppisin
 
