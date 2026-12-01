@@ -52,6 +52,6 @@
 | [`rollD_onlinevspood_tehingud.png`](images/rollD_onlinevspood_tehingud.png) | Võrdle online vs pood tehingute arvu |
 | [`rollD_sularahamaksed_Tartus.png`](images/rollD_sularahamaksed_Tartus.png) | Kombineeri tingimused: Leia sularahamaksed Tartus |
 
-## Meeskonna töö
-
-https://docs.google.com/presentation/d/1OSvAZDeuVsxKY09hgog5AWu8bpQH22dgcPJkZZhqlKk/edit?slide=id.p#slide=id.p
+## Grupi Githubi ja esitluse lingid
+Meeskonna esitlus: https://docs.google.com/presentation/d/1OSvAZDeuVsxKY09hgog5AWu8bpQH22dgcPJkZZhqlKk/edit?slide=id.p#slide=id.p
+Meeskonna Github: https://github.com/15sigrid/urbanstyle-sales-analytics/tree/main/week-1 

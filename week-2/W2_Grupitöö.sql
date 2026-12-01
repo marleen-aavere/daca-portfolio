@@ -2,7 +2,7 @@
 -- Roll: Müügiandmete puhastaja
 -- Eesmärk: Leia duplikaadid, NULL väärtused ja vigased kuupäevad sales tabelis. Loo test koopia, puhasta ja dokumenteeri kõik muudatused.
 -- Autor: Marleen Aavere
--- Kuupäev: 2024-11-17
+-- Kuupäev: 2026-11-17
 -- ============================================
 -- Samm 1
 -- ============================================

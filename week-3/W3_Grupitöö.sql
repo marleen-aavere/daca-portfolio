@@ -2,7 +2,7 @@
 -- Roll B: "Kadunud klientide" tuvastamine
 -- Eesmärk: Leida kadunud kliendid, kes pole kunagi midagi ostnud
 -- Autor: Marleen Aavere
--- Kuupäev: 2024-11-24
+-- Kuupäev: 2026-11-24
 -- ============================================
 -- Samm 1
 -- ============================================

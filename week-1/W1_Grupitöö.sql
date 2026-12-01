@@ -2,7 +2,7 @@
 -- Roll: Müügikanalite uurija
 -- Eesmärk: Toomas tahab teada, milliste kanalite ja asukohtade kaudu UrbanStyle müüki teeb: millised müügikanalid on olemas? millistes kauplustes müüakse? milliseid makseviise kasutatakse? kas on tehinguid ilma asukoha infota?
 -- Autor: Marleen Aavere
--- Kuupäev: 2024-11-12
+-- Kuupäev: 2026-11-12
 
 -- ============================================
 -- Päring 1: Millised müügikanalid, asukohad ja makseviisid on?

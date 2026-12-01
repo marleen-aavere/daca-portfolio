@@ -9,7 +9,7 @@
 ### Individuaalne
 - Originaaltabeli puhastus: kustuta sales duplikaadid, paranda tuleviku kuupäevad ja ühtlusta linnanimed customers tabelis.
 - Inventory CSV fail lisatud Supabase'i.
-- Failid: [`W3_JOINs.sql`](W3_JOINs.sql) , [`W3_Kliendiraport`](W3_Kliendiraport.sql)
+- Failid: [`W3_JOINs.sql`](W3_JOINs.sql) , [`W3_Kliendiraport.sql`](W3_Kliendiraport.sql)
 - NotebookLM-i lisasin 2 uut RAG faili
 - INNER JOIN näitab ainult ridu, kus mõlemas tabelis on sobivus. Süntaks: FROM a INNER JOIN b ON a.key = b.key.
 - LEFT JOIN säilitab kõik read vasakust tabelist. Kui paremal sobivust pole, on veerud NULL.
