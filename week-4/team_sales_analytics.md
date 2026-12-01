@@ -30,7 +30,7 @@ Analüüsisin tootekategooriaid, laoseisu ning müüdud vs laos suhteid, et leid
 - Müüdi kokku 18 379 ühikut. Kõige rohkem müüsid meesteriided (4121 ühikut ehk 22%) ja kõige vähem aksessuaarid (3231 ühikut ehk 18%).
 - Keskmine müük toote kohta on kõigil kategooriatel peaaegu sama (50,88–54,21 ühikut), seega kategooriate vahe tuleb peamiselt toodete arvust.
 - Igas kategoorias moodustab TOP 3 toodet vaid 5–7% kategooria müügist ja TOP 1 ning TOP 3 vahe on 1–8 ühikut. Müük on laiali ja ükski toode ei domineeri.
-- Kõigil 12 duplikaadil oli müük 0, originaaltoodetel müük olemas. Kõiki 350 unikaalset toodet on vähemalt kord müüdud.
+- Kõigil 12 duplikaadil oli müük 0, kõiki 350 unikaalset toodet on vähemalt kord müüdud.
 
 ## Teostatud analüüs
 - Tegin tootekategooriate ülevaate: GROUP BY category, toodete arv, keskmine, minimaalne ja maksimaalne hind.
@@ -43,7 +43,7 @@ Analüüsisin tootekategooriaid, laoseisu ning müüdud vs laos suhteid, et leid
 Eemaldada duplikaadid products tabelist või filtreerida need päringutes välja (nt product_id < 1351) ning lisada unikaalsuse kontroll, et sama toodet ei saaks topelt sisestada. Kuna ükski toode ei domineeri, jälgida laoseisu kogu kategooria tasandil, mitte üksikute toodete põhjal. Uurida, kas aksessuaaride väiksem müük tuleneb väiksemast sortimendist (62 toodet).
 
 ## AI kasutamine
-Kasutasin Claude'i `products` ja `sales` ühendamise päringu ning edasijõudnute taseme TOP 3 päringu (kaks CTE-d + `ROW_NUMBER()`) koostamisel. AI aitas märgata, et järjestuses olid sama nime ja hinnaga read, ja tegi kontrollpäringud, mille abil tuvastasin 12 duplikaati ning müügitabelis tagastused. Käivitasin ja kontrollisin kõik päringud ise Supabase'is.
+Kasutasin Claude'i edasijõudnute taseme TOP 3 päringu (kaks CTE-d + `ROW_NUMBER()`) koostamisel. AI aitas märgata, et järjestuses olid sama nime ja hinnaga read ja tegi kontrollpäringud, mille abil tuvastasin 12 duplikaati ning müügitabelis tagastused. Käivitasin ja kontrollisin kõik päringud ise Supabase'is.
 
 ## Grupi Githubi ja esitluse lingid
 - Meeskonna esitlus: https://docs.google.com/presentation/d/1YkMrbr_aHex9dxeDiMldX2Ad01wRYJSndMyFpmRTV18/edit?slide=id.p1#slide=id.p1
