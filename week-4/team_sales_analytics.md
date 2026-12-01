@@ -11,7 +11,7 @@
 
 ## Ülevaade
 
-Analüüsida tootekategooriaid, laoseisu ning müüdud vs laos suhteid, et leida probleemsed kategooriad.
+Analüüsisin tootekategooriaid, laoseisu ning müüdud vs laos suhteid, et leida probleemsed kategooriad.
 
 ## Failid
 
@@ -46,5 +46,5 @@ Eemaldada duplikaadid products tabelist või filtreerida need päringutes välja
 Kasutasin Claude'i `products` ja `sales` ühendamise päringu ning edasijõudnute taseme TOP 3 päringu (kaks CTE-d + `ROW_NUMBER()`) koostamisel. AI aitas märgata, et järjestuses olid sama nime ja hinnaga read, ja tegi kontrollpäringud, mille abil tuvastasin 12 duplikaati ning müügitabelis tagastused. Käivitasin ja kontrollisin kõik päringud ise Supabase'is.
 
 ## Grupi Githubi ja esitluse lingid
-- Meeskonna esitlus: 
+- Meeskonna esitlus: https://docs.google.com/presentation/d/1YkMrbr_aHex9dxeDiMldX2Ad01wRYJSndMyFpmRTV18/edit?slide=id.p1#slide=id.p1
 - Meeskonna Github: https://github.com/15sigrid/urbanstyle-sales-analytics/tree/main/week-4
