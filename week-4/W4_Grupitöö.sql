@@ -14,8 +14,9 @@ SELECT
   MIN(p.retail_price) AS min_hind,
   MAX(p.retail_price) AS max_hind
 FROM products p
+WHERE p.product_id < 1351                       -- Lisasin juurde, et vältida duplikaate ja saada korrektsed andmed
 GROUP BY p.category
-ORDER BY tooteid DESC;                          -- Kokku 5 kategooriat ja 362 toodet. Tooteid on kõige rohkem meesteriiete kategoorias (82). Kõige vähem on aksessuaare (67). Kõige kallimad on jalanõud, nende keskmine hind on 214,10 eurot ja kallim toode maksab 434,08 eurot. Kõige odavamad on lasteriided (keskmine hind 85,30), mis on alla poole meeste- ja naisteriiete keskmisest.
+ORDER BY tooteid DESC;                          -- Kokku 5 kategooriat ja 350 toodet. Tooteid on kõige rohkem meesteriiete kategoorias (81). Kõige vähem on aksessuaare (62). Kõige kallimad on jalanõud, nende keskmine hind on 212,41 eurot ja kallim toode maksab 434,08 eurot. Kõige odavamad on lasteriided (keskmine hind 85,88), mis on alla poole meeste- ja naisteriiete keskmisest.
 -- ============================================================
 -- Samm 2
 -- ============================================================

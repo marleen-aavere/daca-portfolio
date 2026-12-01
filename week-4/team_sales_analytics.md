@@ -20,7 +20,7 @@ Analüüsida tootekategooriaid, laoseisu ning müüdud vs laos suhteid, et leida
 | [`W4_Grupitöö.sql`](W4_Grupitöö.sql) | Roll C päringud koos tulemustega |
 | [`rollC_kategooriad.png`](images/rollC_kategooriad.png) | Tootekategooriate koondandmed - ülevaade kategooriate kaupa |
 | [`rollC_müüdudvslaos.png`](images/rollC_müüdudvslaos.png) | Müüdud vs laos |
-| [`rollC_kategooriate_sees_järjestus`](images/rollC_kategooria_sees_järjestus.png) | Toodete järjestus kategooria sees |
+| [`rollC_kategooria_sees_järjestus`](images/rollC_kategooria_sees_järjestus.png) | Toodete järjestus kategooria sees |
 | [`rollC_lisaülesanne.png`](images/rollC_lisaülesanne.png) | TOP 3 toodet igas kategoorias ja müügi jaotus |
 
 ## Peamised leiud - Roll C: Inventuuristatistika

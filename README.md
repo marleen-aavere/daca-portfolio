@@ -34,6 +34,11 @@ See repositoorium sisaldab minu DACA õppeprojekte ja portfooliot.
 - Mitme tabeli ühendamine (sales + customers + products, GROUP BY, SUM, COUNT)
 
 ### Week 4: SQL Koondamine ja ärinäitajad
+- Andmete grupeerimine äriloogika järgi, kasutades GROUP BY lauseid
+- Grupeeritud tulemuste filtreerimine HAVING klausliga ja eristada seda WHERE-st
+- Keeruliste päringute struktureerimine CTE-de ja window function'itega
+
+### Week 5: visualiseerimise põhimõtted
 - (tulemas...)
 
 ## Oskused
