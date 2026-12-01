@@ -20,7 +20,7 @@ Analüüsida tootekategooriaid, laoseisu ning müüdud vs laos suhteid, et leida
 | [`W4_Grupitöö.sql`](W4_Grupitöö.sql) | Roll C päringud koos tulemustega |
 | [`rollC_kategooriad.png`](images/rollC_kategooriad.png) | Tootekategooriate koondandmed - ülevaade kategooriate kaupa |
 | [`rollC_müüdudvslaos.png`](images/rollC_müüdudvslaos.png) | Müüdud vs laos |
-| [`rollC_kategooriate_sees_järjestus`](images/rollC_kategooriate_sees_järjestus.png) | Toodete järjestus kategooria sees |
+| [`rollC_kategooriate_sees_järjestus`](images/rollC_kategooria_sees_järjestus.png) | Toodete järjestus kategooria sees |
 | [`rollC_lisaülesanne.png`](images/rollC_lisaülesanne.png) | TOP 3 toodet igas kategoorias ja müügi jaotus |
 
 ## Peamised leiud - Roll C: Inventuuristatistika
@@ -46,5 +46,5 @@ Eemaldada duplikaadid products tabelist või filtreerida need päringutes välja
 Kasutasin Claude'i `products` ja `sales` ühendamise päringu ning edasijõudnute taseme TOP 3 päringu (kaks CTE-d + `ROW_NUMBER()`) koostamisel. AI aitas märgata, et järjestuses olid sama nime ja hinnaga read, ja tegi kontrollpäringud, mille abil tuvastasin 12 duplikaati ning müügitabelis tagastused. Käivitasin ja kontrollisin kõik päringud ise Supabase'is.
 
 ## Grupi Githubi ja esitluse lingid
-Meeskonna esitlus (slide/doc): 
-Meeskonna Github: https://github.com/15sigrid/urbanstyle-sales-analytics/tree/main/week-4
+- Meeskonna esitlus: 
+- Meeskonna Github: https://github.com/15sigrid/urbanstyle-sales-analytics/tree/main/week-4
