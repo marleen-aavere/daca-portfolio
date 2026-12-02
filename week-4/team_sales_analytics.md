@@ -30,6 +30,16 @@ Analüüsisin tootekategooriaid, laoseisu ning müüdud vs laos suhteid, et leid
 - Kõiki 350 unikaalset toodet on vähemalt kord müüdud. Esialgsed "müümata tooted" olid duplikaadid, mille müük oli 0.
 - Müüdi kokku 18 379 ühikut. Enim müüsid meesteriided (4 121 ühikut) ja vähim aksessuaarid (3 231 ühikut).
 - Käibe liider on jalanõud (774 034,75 €, 26,6%), millele järgnevad meesteriided (749 798,72 €) ja naisteriided (686 464,24 €). Lasteriided on käibes viimased (305 844,45 €, 10,5%). Jalanõud ületavad meesteriided käibes, kuigi müüdi vähem ühikuid, sest ühiku keskmine hind on kõrgem (207 € vs 182 €).
+
+| Kategooria | Müügiga tooteid | Müüdud ühikut | Ühikute osakaal | Keskmine müük toote kohta | Käive (€) | Käibe osakaal |
+|---|---|---|---|---|---|---|
+| Meesteriided | 81 | 4 121 | 22,4% | 50,88 | 749 798,72 | 25,8% |
+| Jalanõud | 71 | 3 737 | 20,3% | 52,63 | 774 034,75 | 26,6% |
+| Lasteriided | 68 | 3 686 | 20,1% | 54,21 | 305 844,45 | 10,5% |
+| Naisteriided | 68 | 3 604 | 19,6% | 53,00 | 686 464,24 | 23,6% |
+| Aksessuaarid | 62 | 3 231 | 17,6% | 52,11 | 393 035,82 | 13,5% |
+| **Kokku** | **350** | **18 379** | **100%** | | **2 909 177,98** | **100%** |
+
 - Keskmine müük toote kohta on kõigil kategooriatel peaaegu sama (50,88–54,21 ühikut), seega kategooriate vahed tulevad peamiselt toodete arvust.
 - Igas kategoorias moodustab TOP 3 toodet vaid 5–7% kategooria müügist ja TOP 1 ning TOP 3 vahe on 1–8 ühikut. Enimmüüdud toode on jalanõude "Moodne seemisnahkne oxfordid" (83 ühikut). Ükski toode ei domineeri.
 
