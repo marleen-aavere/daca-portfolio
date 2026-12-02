@@ -11,7 +11,7 @@
 
 ## Ülevaade
 
-Analüüsisin tootekategooriaid, laoseisu ning müüdud vs laos suhteid, et leida probleemsed kategooriad.
+Analüüsisin tootekategooriaid, laoseisu ning müüdud vs laos suhteid, et leida probleemsed kategooriad. Samuti koostasin ka grupitöö read.me ja lisasin Githubi.
 
 ## Failid
 
@@ -40,8 +40,8 @@ Analüüsisin tootekategooriaid, laoseisu ning müüdud vs laos suhteid, et leid
 | Aksessuaarid | 62 | 3 231 | 17,6% | 52,11 | 393 035,82 | 13,5% |
 | **Kokku** | **350** | **18 379** | **100%** | | **2 909 177,98** | **100%** |
 
-- Keskmine müük toote kohta on kõigil kategooriatel peaaegu sama (50,88–54,21 ühikut), seega kategooriate vahed tulevad peamiselt toodete arvust.
-- Igas kategoorias moodustab TOP 3 toodet vaid 5–7% kategooria müügist ja TOP 1 ning TOP 3 vahe on 1–8 ühikut. Enimmüüdud toode on jalanõude "Moodne seemisnahkne oxfordid" (83 ühikut). Ükski toode ei domineeri.
+- Keskmine müük toote kohta on kõigil kategooriatel üsna ühtlane (50,88–54,21 ühikut), seega kategooriate vahed tulevad peamiselt toodete arvust.
+- Igas kategoorias moodustab TOP 3 toodet vaid 5–7% kategooria müügist ja TOP 1 ning TOP 3 vahe on 1–12 ühikut. Enimmüüdud toode on jalanõude "Moodne seemisnahkne oxfordid" (83 ühikut). Ükski toode ei domineeri.
 
 | Kategooria | Koht | Toode | Müüdud (ühikut) | Osakaal kategooria müügist |
 |---|---|---|---|---|
