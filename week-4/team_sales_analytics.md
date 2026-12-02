@@ -25,12 +25,12 @@ Analüüsisin tootekategooriaid, laoseisu ning müüdud vs laos suhteid, et leid
 
 ## Peamised leiud - Roll C: Inventuuristatistika
 
-- Tooteid on 5 kategoorias. Esmapilgul 362 toodet, kuid 12 neist (3%) on duplikaadid, seega unikaalseid tooteid on 350.
-- Kõige rohkem tooteid on meesteriietes (81) ja kõige vähem aksessuaarides (62). Jalanõud on kõige kallimad (keskmine hind 214,10 €) ja lasteriided kõige odavamad (85,30 €).
-- Müüdi kokku 18 379 ühikut. Kõige rohkem müüsid meesteriided (4121 ühikut ehk 22%) ja kõige vähem aksessuaarid (3231 ühikut ehk 18%).
-- Keskmine müük toote kohta on kõigil kategooriatel peaaegu sama (50,88–54,21 ühikut), seega kategooriate vahe tuleb peamiselt toodete arvust.
-- Kõigil 12 duplikaadil oli müük 0, kõiki 350 unikaalset toodet on vähemalt kord müüdud.
-- Igas kategoorias moodustab TOP 3 toodet vaid 5–7% kategooria müügist ja TOP 1 ning TOP 3 vahe on 1–8 ühikut. Müük on laiali ja ükski toode ei domineeri.
+- 12 toodet 362-st (3%) on duplikaadid (sama nimi ja hind, product_id 1351–1362). Unikaalseid tooteid on 350: meesteriided 81, jalanõud 71, lasteriided 68, naisteriided 68 ja aksessuaarid 62.
+- Kõiki 350 unikaalset toodet on vähemalt kord müüdud. Esialgsed "müümata tooted" olid duplikaadid, mille müük oli 0.
+- Müüdi kokku 18 379 ühikut. Enim müüsid meesteriided (4 121 ühikut) ja vähim aksessuaarid (3 231 ühikut).
+- Käibe liider on jalanõud (774 034,75 €, 26,6%), millele järgnevad meesteriided (749 798,72 €) ja naisteriided (686 464,24 €). Lasteriided on käibes viimased (305 844,45 €, 10,5%). Jalanõud ületavad meesteriided käibes, kuigi müüdi vähem ühikuid, sest ühiku keskmine hind on kõrgem (207 € vs 182 €).
+- Keskmine müük toote kohta on kõigil kategooriatel peaaegu sama (50,88–54,21 ühikut), seega kategooriate vahed tulevad peamiselt toodete arvust.
+- Igas kategoorias moodustab TOP 3 toodet vaid 5–7% kategooria müügist ja TOP 1 ning TOP 3 vahe on 1–8 ühikut. Enimmüüdud toode on jalanõude "Moodne seemisnahkne oxfordid" (83 ühikut). Ükski toode ei domineeri.
 
 | Kategooria | Koht | Toode | Müüdud (ühikut) | Osakaal kategooria müügist |
 |---|---|---|---|---|
@@ -51,17 +51,17 @@ Analüüsisin tootekategooriaid, laoseisu ning müüdud vs laos suhteid, et leid
 | Naisteriided | 3 | Minimalistlik džersii chino püksid | 72 | 2,00% |
 
 ## Teostatud analüüs
-- Tegin tootekategooriate ülevaate: GROUP BY category, toodete arv, keskmine, minimaalne ja maksimaalne hind.
-- Ühendasin products ja sales tabelid, rühmitasin kategooria järgi, summeerisin müüdud koguse ja arvutasin keskmise müügi toote kohta. HAVING-iga filtreerisin kategooriad müügimahu piiri järgi.
-- Järjestasin tooted hinna järgi kategooria sees window function'iga (ROW_NUMBER() OVER (PARTITION BY category ORDER BY retail_price DESC)).
-- Lisaülesandena leidsin CTE ja ROW_NUMBER() abil igas kategoorias TOP 3 enimmüüdud toodet ning arvutasin nende osakaalu kategooria müügist.
-- Kui järjestuses oli sama nime ja hinnaga ridu, kontrollisin neid eraldi päringuga (LEFT JOIN + GROUP BY) ja tuvastasin 12 duplikaati.
+- Tegin kategooriate ülevaate (GROUP BY, COUNT, AVG, MIN, MAX).
+- Ühendasin products ja sales, summeerisin müüdud koguse, arvutasin käibe total_price järgi ja kasutasin HAVING filtrit.
+- Järjestasin tooted hinna järgi kategooria sees (ROW_NUMBER() OVER PARTITION BY). Märkasin järjestikuseid ridu sama nime ja hinnaga ning kontrollisin neid LEFT JOIN + GROUP BY päringuga.
+- Lisaülesandena leidsin TOP 3 enimmüüdud toodet igas kategoorias (CTE + ROW_NUMBER()) ja nende osakaalu kategooria müügist, duplikaadid välja filtreeritud.
+- Lisaleiuna arvutasin kategooriate käibe ja osakaalu kogukäibest (2 909 177,98 €).
 
 ## Soovitused
-Eemaldada duplikaadid products tabelist või filtreerida need päringutes välja (nt product_id < 1351) ning lisada unikaalsuse kontroll, et sama toodet ei saaks topelt sisestada. Kuna ükski toode ei domineeri, jälgida laoseisu kogu kategooria tasandil, mitte üksikute toodete põhjal. Uurida, kas aksessuaaride väiksem müük tuleneb väiksemast sortimendist (62 toodet).
+Eemaldada duplikaadid products tabelist või filtreerida need päringutes välja (product_id < 1351) ja lisada unikaalsuse kontroll. Prioritiseerida laoseisu ja turundust jalanõudele ja meesteriietele, sest need annavad üle poole käibest (52%). Kaaluda lasteriiete hinnapoliitikat (müügimaht korralik, käive väike). Kuna ükski toode ei domineeri, jälgida laoseisu kogu kategooria tasandil, mitte üksikute toodete põhjal.
 
 ## AI kasutamine
-Kasutasin Claude'i edasijõudnute taseme TOP 3 päringu (kaks CTE-d + `ROW_NUMBER()`) koostamisel. AI aitas märgata, et järjestuses olid sama nime ja hinnaga read ja tegi kontrollpäringud, mille abil tuvastasin 12 duplikaati ning müügitabelis tagastused. Käivitasin ja kontrollisin kõik päringud ise Supabase'is.
+Kasutasin Claude'i edasijõudnute taseme TOP 3 päringu (kaks CTE-d + `ROW_NUMBER()`) koostamisel. AI aitas märgata, et järjestuses olid sama nime ja hinnaga read ja tegi kontrollpäringud, mille abil tuvastasin 12 duplikaati. Samuti, soovitas AI mul uurida käivet vastavalt kategooriale kogu perioodi ulatuses ning koostas mulle ise päringu. Käivitasin ja kontrollisin kõik päringud ise Supabase'is.
 
 ## Grupi Githubi ja esitluse lingid
 - Meeskonna esitlus: https://docs.google.com/presentation/d/1YkMrbr_aHex9dxeDiMldX2Ad01wRYJSndMyFpmRTV18/edit?slide=id.p1#slide=id.p1
