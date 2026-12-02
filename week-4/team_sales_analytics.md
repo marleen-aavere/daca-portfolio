@@ -22,6 +22,7 @@ Analüüsisin tootekategooriaid, laoseisu ning müüdud vs laos suhteid, et leid
 | [`rollC_müüdudvslaos.png`](images/rollC_müüdudvslaos.png) | Müüdud vs laos |
 | [`rollC_kategooria_sees_järjestus`](images/rollC_kategooria_sees_järjestus.png) | Toodete järjestus kategooria sees |
 | [`rollC_lisaülesanne.png`](images/rollC_lisaülesanne.png) | TOP 3 toodet igas kategoorias ja müügi jaotus |
+| [`rollC_käive.png`](images/rollC_käive.png) | Käive kogu perioodi ulatuses kategooria kaupa |
 
 ## Peamised leiud - Roll C: Inventuuristatistika
 

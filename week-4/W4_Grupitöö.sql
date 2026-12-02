@@ -93,3 +93,17 @@ SELECT
 FROM jarjestus
 WHERE koht <= 3
 ORDER BY category, koht;                  -- Igas kategoorias müüvad kõige paremini pigem tavalised tooted ja vahe nende vahel on väike. TOP 1 tooted: aksessuaarides Stiilne puust müts (78), jalanõudes Moodne seemisnahkne oxfordid (83), lasteriietes Minimalistlik villane pühapäevakleit (81), meesteriietes Elegantne flanellne cargo püksid (73), naisteriietes Sportlik siidine cargo püksid (77). Müük on ühtlane: iga TOP 3 moodustab kategooria müügist vaid umbes 5–7% ja TOP 1 ning TOP 3 vahe on 1–8 ühikut. Järeldus: ükski toode ei domineeri, seega ei sõltu müük mõnest üksikust "staarist".
+
+-- AI soovitas ka uurida käivet (netos) vastavalt kategooriale kogu perioodi ulatuses ning kirjutas mulle päringu:
+SELECT
+  p.category,
+  SUM(s.quantity)                                   AS muudud_uhikuid,
+  ROUND(SUM(s.total_price), 2)                      AS kaive,
+  ROUND(SUM(s.total_price) / SUM(s.quantity), 2)    AS keskmine_hind_uhiku_kohta,
+  ROUND(100.0 * SUM(s.total_price)
+        / SUM(SUM(s.total_price)) OVER (), 1)       AS kaibe_osakaal_pct
+FROM products p
+JOIN sales s ON s.product_id = p.product_id
+WHERE p.product_id < 1351
+GROUP BY p.category
+ORDER BY kaive DESC;

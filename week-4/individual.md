@@ -21,9 +21,10 @@
 - Roll C: Inventuuristatistika
 - Tooteid on 5 kategoorias. Esmapilgul 362 toodet, kuid 12 neist (3%) on duplikaadid, seega unikaalseid tooteid on 350.
 - Kõige rohkem tooteid on meesteriietes (81) ja kõige vähem aksessuaarides (62). Jalanõud on kõige kallimad (keskmine hind 214,10 €) ja lasteriided kõige odavamad (85,30 €).
+- Käibe liider on jalanõud (774 034,75 €, 26,6%), millele järgnevad meesteriided (749 798,72 €) ja naisteriided (686 464,24 €). Lasteriided on käibes viimased (305 844,45 €, 10,5%). Jalanõud ületavad meesteriided käibes, kuigi müüdi vähem ühikuid, sest ühiku keskmine hind on kõrgem (207 € vs 182 €).
 - Müüdi kokku 18 379 ühikut. Kõige rohkem müüsid meesteriided (4121 ühikut ehk 22%) ja kõige vähem aksessuaarid (3231 ühikut ehk 18%).
 - Keskmine müük toote kohta on kõigil kategooriatel peaaegu sama (50,88–54,21 ühikut), seega kategooriate vahe tuleb peamiselt toodete arvust.
-- Igas kategoorias moodustab TOP 3 toodet vaid 5–7% kategooria müügist ja TOP 1 ning TOP 3 vahe on 1–8 ühikut. Müük on laiali ja ükski toode ei domineeri.
+- Igas kategoorias moodustab TOP 3 toodet vaid 5–7% kategooria müügist ja TOP 1 ning TOP 3 vahe on 1–8 ühikut. Ükski toode ei domineeri.
 - Kõigil 12 duplikaadil oli müük 0, originaaltoodetel müük olemas. Kõiki 350 unikaalset toodet on vähemalt kord müüdud.
 
 Päringud: [`W4_Grupitöö.sql`](W4_Grupitöö.sql)
