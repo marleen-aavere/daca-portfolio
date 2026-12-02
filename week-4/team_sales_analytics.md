@@ -29,8 +29,26 @@ Analüüsisin tootekategooriaid, laoseisu ning müüdud vs laos suhteid, et leid
 - Kõige rohkem tooteid on meesteriietes (81) ja kõige vähem aksessuaarides (62). Jalanõud on kõige kallimad (keskmine hind 214,10 €) ja lasteriided kõige odavamad (85,30 €).
 - Müüdi kokku 18 379 ühikut. Kõige rohkem müüsid meesteriided (4121 ühikut ehk 22%) ja kõige vähem aksessuaarid (3231 ühikut ehk 18%).
 - Keskmine müük toote kohta on kõigil kategooriatel peaaegu sama (50,88–54,21 ühikut), seega kategooriate vahe tuleb peamiselt toodete arvust.
-- Igas kategoorias moodustab TOP 3 toodet vaid 5–7% kategooria müügist ja TOP 1 ning TOP 3 vahe on 1–8 ühikut. Müük on laiali ja ükski toode ei domineeri.
 - Kõigil 12 duplikaadil oli müük 0, kõiki 350 unikaalset toodet on vähemalt kord müüdud.
+- Igas kategoorias moodustab TOP 3 toodet vaid 5–7% kategooria müügist ja TOP 1 ning TOP 3 vahe on 1–8 ühikut. Müük on laiali ja ükski toode ei domineeri.
+
+| Kategooria | Koht | Toode | Müüdud (ühikut) | Osakaal kategooria müügist |
+|---|---|---|---|---|
+| Aksessuaarid | 1 | Stiilne puust müts | 78 | 2,41% |
+| Aksessuaarid | 2 | Praktiline nahkne sõrmus | 75 | 2,32% |
+| Aksessuaarid | 3 | Moodne keraamiline sall | 70 | 2,17% |
+| Jalanõud | 1 | Moodne seemisnahkne oxfordid | 83 | 2,22% |
+| Jalanõud | 2 | Õhuline sünteetiline kõrge kontsaga kingad | 79 | 2,11% |
+| Jalanõud | 3 | Minimalistlik seemisnahkne chelsea botased | 71 | 1,90% |
+| Lasteriided | 1 | Minimalistlik villane pühapäevakleit | 81 | 2,20% |
+| Lasteriided | 2 | Luksuslik softshell komplekt | 80 | 2,17% |
+| Lasteriided | 3 | Vintage villane püksid | 73 | 1,98% |
+| Meesteriided | 1 | Elegantne flanellne cargo püksid | 73 | 1,77% |
+| Meesteriided | 2 | Luksuslik puuvillane linane särk | 73 | 1,77% |
+| Meesteriided | 3 | Praktiline puuvillane ülikond | 72 | 1,75% |
+| Naisteriided | 1 | Sportlik siidine cargo püksid | 77 | 2,14% |
+| Naisteriided | 2 | Soe džersii cargo püksid | 74 | 2,05% |
+| Naisteriided | 3 | Minimalistlik džersii chino püksid | 72 | 2,00% |
 
 ## Teostatud analüüs
 - Tegin tootekategooriate ülevaate: GROUP BY category, toodete arv, keskmine, minimaalne ja maksimaalne hind.
