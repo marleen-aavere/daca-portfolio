@@ -16,6 +16,7 @@
 - Puhastasin products ja customers tabelid Supabase'is [`W5_Tabelite_puhastamine.sql`](W5_Tabelite_puhastamine.sql)
 - Õppisin diagrammitüüpe: kuidas valida õige graafik õigele küsimusele (5 tüüpi); dashboard'i disaini: kuidas paigutada elemendid nii, et silm liiguks õigesse kohta; filtrite ja interaktiivsuse loogikat: kuidas muuta üks dashboard mitmeks vaateks; kuidas kujundada terviklik investori dashboard'i kavand
 - Viis diagrammitüüpi
+
 | Tüüp | Millal kasutada | Millal MITTE kasutada | UrbanStyle näide |
 |------|-----------------|-----------------------|------------------|
 | **Joondiagramm** (line chart) | Trend ajas (kuud, kvartid) | Kategooriate võrdlus, alla 3 andmepunkti | Igakuine käive 2024 |
@@ -23,16 +24,17 @@
 | **Sektordiagramm** (pie chart) | Osad tervikust, max 5-6 osa | Üle 6 kategooria, sarnased suurused | Müük linnade lõikes (Tallinn, Tartu, Pärnu, Online) |
 | **Hajuvusdiagramm** (scatter plot) | Kahe muutuja seos | Alla 20 punkti, ajatrend | Reklaamikulud vs müügitulu |
 | **KPI kaart** (metric card) | Üks kriitiline number kontekstiga | Ilma võrdluseta, number üksi ei ütle midagi | Kogukäive €305K (+15%) |
+
 - Dashboard'i anatoomia: pealkiri, KPI kaardid, peadiagramm, tugigraafikud ja filtrid
 - Z-muster (dashboard-i skanneerimine) ja F-muster (teksti lugemine)
-- Filtrite tüübid: 
+- Filtrite tüübid
+
 | Filtritüüp | Mida teeb | Näide | Tööriist |
 |------------|-----------|-------|----------|
 | **Slicer / Dropdown** | Kasutaja valib väärtuse loendist | [ Tallinn ▼ ] | Power BI: Slicer visual, Plotly: `st.selectbox` |
 | **Kuupäevavahemik** (date range) | Kasutaja valib ajaperioodi | [01.01.2024] — [31.12.2024] | Power BI: Date slicer, Plotly: `st.date_input` |
 | **Cross-filter** | Klikk ühel diagrammil filtreerib teisi | Klikk "Tallinn" sektordiagrammil → käivetrend näitab ainult Tallinna | Power BI: automaatne, Plotly: callback |
 | **Drill-down** | Klikk avab detailsema taseme | Klikk "Q4" → näed oktoober, november, detsember eraldi | Power BI: drill-down, Plotly: manuaalne |
-
 
 ### Grupitöö (Sales Analytics team)
 
