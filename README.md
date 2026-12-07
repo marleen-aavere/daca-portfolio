@@ -38,14 +38,22 @@ See repositoorium sisaldab minu DACA õppeprojekte ja portfooliot.
 - Grupeeritud tulemuste filtreerimine HAVING klausliga ja eristada seda WHERE-st
 - Keeruliste päringute struktureerimine CTE-de ja window function'itega
 
-### Week 5: visualiseerimise põhimõtted
+### Week 5-6: Visualiseerimine
+- Õige diagrammitüübi valimine iga äriküsimuse jaoks (joon-, tulp-, sektor-, hajuvusdiagramm, KPI kaart)
+- Dashboard'i paigutuse kavandamine, mis järgib visuaalset hierarhiat ja Z/F-mustrit
+- Filtrite ja interaktiivsuse loogika planeerimine, mis muudab staatilise dashboard'i dünaamiliseks
+
+### Week 7-8: Python
+- (tulemas...)
+
+### Week 9-10: Portfoolio + Karjäär
 - (tulemas...)
 
 ## Oskused
 
 - **SQL:** PostgreSQL, Supabase
 - **Python:** pandas, plotly (tulemas...)
-- **Visualiseerimine:** Power BI / Streamlit (tulemas...)
+- **Visualiseerimine:** Power BI / Streamlit 
 - **Tööriistad:** GitHub, VS Code
 
 ## Kontakt
