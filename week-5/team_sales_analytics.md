@@ -24,7 +24,7 @@ Eesmärk on luua üks investori dashboard, mis vastab kolmele küsimusele:
 | [`W5_Grupitöö.sql`](W5_Grupitöö.sql) | Roll D päringud koos tulemustega |
 | [`rollD_KPId.png`](images/rollD_KPId.png) | KPI-d: kogutulu, kliendid ja keskmine tellimus (AOV) |
 | [`rollD_kasv.png`](images/rollD_kasv.png) | Aastate järgi kasv (2023, 2024, 2025 märtsini) |
-| [`rollD_müügitulu_trend.png`](images/rollD_müügitulu_trend.png.png) | Müügitulu trend kuude lõikes |
+| [`rollD_müügitulu_trend.png`](images/rollD_müügitulu_trend.png) | Müügitulu trend kuude lõikes |
 
 ## Peamised leiud - Roll D: Investor (koondvaade) + juhtroll
 
@@ -47,7 +47,7 @@ Eesmärk on luua üks investori dashboard, mis vastab kolmele küsimusele:
 | Keskmine tellimus (AOV) | 288,90 EUR | 286,23 EUR | -0,9% |
 
 ## Disainiotsused
-- UrbanStyle brändivärv #009B8D (teal) joondiagrammil
+- UrbanStyle brändivärv #009B8D joondiagrammil
 - KPI-d üleval, peadiagramm all, kõik mahub ühele ekraanile
 - Joondiagrammi y-telg algab nullist, et kasv ei paistaks suuremana kui on
 - Sirged jooned punktide vahel (Linear), et iga kuu väärtus oleks täpselt loetav
@@ -61,7 +61,7 @@ Eesmärk on luua üks investori dashboard, mis vastab kolmele küsimusele:
 | Kogutulu | Kõigi tehingute müügitulu kokku |
 | AOV | Keskmine tellimuse väärtus |
 | Aktiivsed kliendid | Unikaalsete klientide arv (tühjad `customer_id` välja jäetud) |
-| Kasv % | Müügitulu kasv 2024 vs 2023 |
+| Kasv % | Müügitulu kasv 2023 vs 2024 |
 
 ```dax
 Kogutulu = SUM('public sales'[total_price])
