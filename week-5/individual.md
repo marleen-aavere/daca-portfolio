@@ -45,6 +45,7 @@
 Päringud: [`W5_Grupitöö.sql`](W5_Grupitöö.sql)
 
 ## Mida ma õppisin?
+- Power BI funktsioone 
 - Trend = joon, võrdlus = tulp, osa tervikust = sektor, üks number = KPI kaart
 - Power BI superpower on slicer: interaktiivne filter
 - Knaflic (Ch 5) sõnastab lihtsa reegli: Mõtle äriküsimusele, mitte andmetele

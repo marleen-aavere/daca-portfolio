@@ -20,4 +20,4 @@
 
 - Ühise chati loomine
 - Ühise märkmiku ‘UrbanStyle Sales Analytics’ loomine, RAG failide lisamine (4 faili), podcasti loomine ning küsimuste esitamine
-- Sales Analytics NotebookLM: [https://notebook.google.com/notebook/836e7d1a-0068-4c8c-a9a2-29ac7a7a0280](https://notebook.google.com/notebook/836e7d1a-0068-4c8c-a9a2-29ac7a7a0280)
+- Sales Analytics NotebookLM: [link](https://notebook.google.com/notebook/836e7d1a-0068-4c8c-a9a2-29ac7a7a0280)

@@ -57,5 +57,5 @@ Leidsin 5116 duplikaati ehk iga kolmas rida oli kordus, mis paisutas müügitulu
 - Andmete lõppkuupäevast hilisemad kirjed vajavad edasist käsitlemist, et tagada nende korrektne kasutamine analüüsides. 
 
 ## Grupi Githubi ja esitluse lingid
-- Meeskonna esitlus: https://docs.google.com/presentation/d/1qQ7wK_4pNYztKWZQMCtan6fLj89MBDSxOG7baWZOtis/edit?usp=sharing
-- Meeskonna Github: https://github.com/15sigrid/urbanstyle-sales-analytics/blob/main/week-2/README.md 
+- Meeskonna esitlus: [link](https://docs.google.com/presentation/d/1qQ7wK_4pNYztKWZQMCtan6fLj89MBDSxOG7baWZOtis/edit?usp=sharing)
+- Meeskonna Github: [link](https://github.com/15sigrid/urbanstyle-sales-analytics/blob/main/week-2/README.md)

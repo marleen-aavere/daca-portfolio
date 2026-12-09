@@ -42,6 +42,6 @@ Analüüsisin klientide ja müügi tabeleid LEFT JOIN-iga, et tuvastada kliendid
 - Puhastada kliendiandmed (duplikaadid, tühikud ja tähesuurus nimedes), et andmed ei oleks moonutatud.
 
 ## Grupi Githubi ja esitluse lingid
-- Meeskonna esitlus: https://docs.google.com/presentation/d/1V4vecJNvkw2XtjDkeAVUFLFo_mmHsj9XPD9e25hJWoQ/edit?slide=id.p1#slide=id.p1
-- Meeskonna Github: https://github.com/15sigrid/urbanstyle-sales-analytics/tree/main/week-3
+- Meeskonna esitlus: [link](https://docs.google.com/presentation/d/1V4vecJNvkw2XtjDkeAVUFLFo_mmHsj9XPD9e25hJWoQ/edit?slide=id.p1#slide=id.p1)
+- Meeskonna Github: [link](https://github.com/15sigrid/urbanstyle-sales-analytics/tree/main/week-3)
 

@@ -75,5 +75,5 @@ Eemaldada duplikaadid products tabelist või filtreerida need päringutes välja
 Kasutasin Claude'i edasijõudnute taseme TOP 3 päringu (kaks CTE-d + `ROW_NUMBER()`) koostamisel. AI aitas märgata, et järjestuses olid sama nime ja hinnaga read ja tegi kontrollpäringud, mille abil tuvastasin 12 duplikaati. Samuti, soovitas AI mul uurida käivet vastavalt kategooriale kogu perioodi ulatuses ning koostas mulle ise päringu. Käivitasin ja kontrollisin kõik päringud ise Supabase'is.
 
 ## Grupi Githubi ja esitluse lingid
-- Meeskonna esitlus: https://docs.google.com/presentation/d/1YkMrbr_aHex9dxeDiMldX2Ad01wRYJSndMyFpmRTV18/edit?slide=id.p1#slide=id.p1
-- Meeskonna Github: https://github.com/15sigrid/urbanstyle-sales-analytics/tree/main/week-4
+- Meeskonna esitlus: [link](https://docs.google.com/presentation/d/1YkMrbr_aHex9dxeDiMldX2Ad01wRYJSndMyFpmRTV18/edit?slide=id.p1#slide=id.p1)
+- Meeskonna Github: [link](https://github.com/15sigrid/urbanstyle-sales-analytics/tree/main/week-4)
