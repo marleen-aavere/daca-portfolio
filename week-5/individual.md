@@ -45,8 +45,9 @@
 - Hooajalisus. Tipud on suvekuudel ja detsembris, nõrgim kuu on iga aasta jaanuar.
 - Kanalid: pood on kolme kaupluse (Tallinn, Tartu, Pärnu) summa. Tallinn üksi (1,09 M) on veidi suurem kui online (1,01 M).
 - Kasvu allikas. Kasv tuli tehingute arvu kasvust, mitte suuremast ostukorvist:
+
 | Näitaja | 2023 | 2024 | Muutus |
-|---|---:|---:|---:|
+|---|---|---|---|
 | Müügitulu | 1 234 759 EUR | 1 470 358 EUR | +19,1% |
 | Tehinguid | 4 274 | 5 137 | +20,2% |
 | Unikaalseid kliente | 1 755 | 2 113 | +20,4% |
@@ -61,7 +62,7 @@
 
 - Soovitus investorile: kasvatada online-müüki, mis on juba Tallinna poega peaaegu samal tasemel, ja toetada Tartu ning Pärnu kasvu.
 
-Päringud: [`W5_Grupitöö.sql`](W5_Grupitöö.sql); [`rollD_investori_koondvaade.png`](images/rollD_investori_koondvaade.png)
+Päringud: [`W5_Grupitöö.sql`](W5_Grupitöö.sql); [`rollD_investori_koondvaade.png`](images/rollD_investori_koondvaade.png); [`rollD_dashboard.png`](images/rollD_dashboard.png)
 
 ## Mida ma õppisin?
 - Power BI funktsioone 
