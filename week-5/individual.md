@@ -41,8 +41,27 @@
 - Roll D: Investor Dashboard (koondvaade)
 - Fookus: A+B+C peamised leiud ühel slaidil
 - Peamine küsimus: Kas UrbanStyle on investeerimisvääriline?
+- Trend. Kuine müügitulu on kasvanud umbes 80 000 EUR-ilt (jaan. 2023) rekordini ~171 000 EUR (dets. 2024). Aastakasv 2024 vs 2023 on +19% (1,23 M → 1,47 M EUR).
+- Hooajalisus. Tipud on suvekuudel ja detsembris, nõrgim kuu on iga aasta jaanuar.
+- Kanalid: pood on kolme kaupluse (Tallinn, Tartu, Pärnu) summa. Tallinn üksi (1,09 M) on veidi suurem kui online (1,01 M).
+- Kasvu allikas. Kasv tuli tehingute arvu kasvust, mitte suuremast ostukorvist:
+| Näitaja | 2023 | 2024 | Muutus |
+|---|---:|---:|---:|
+| Müügitulu | 1 234 759 EUR | 1 470 358 EUR | +19,1% |
+| Tehinguid | 4 274 | 5 137 | +20,2% |
+| Unikaalseid kliente | 1 755 | 2 113 | +20,4% |
+| Keskmine tellimus (AOV) | 288,90 EUR | 286,23 EUR | -0,9% |
 
-Päringud: [`W5_Grupitöö.sql`](W5_Grupitöö.sql)
+| Näitaja | Väärtus |
+|---|---|
+| Kogutulu | 2,90 M EUR |
+| Aktiivsed kliendid | 2 551 |
+| Keskmine tellimus (AOV) | 287,56 EUR |
+| Kasv 2024 vs 2023 | +19,1% (1,23 M → 1,47 M EUR) |
+
+- Soovitus investorile: kasvatada online-müüki, mis on juba Tallinna poega peaaegu samal tasemel, ja toetada Tartu ning Pärnu kasvu.
+
+Päringud: [`W5_Grupitöö.sql`](W5_Grupitöö.sql); [`rollD_investori_koondvaade.png`](images/rollD_investori_koondvaade.png)
 
 ## Mida ma õppisin?
 - Power BI funktsioone 
