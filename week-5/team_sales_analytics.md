@@ -25,6 +25,8 @@ Eesmärk on luua üks investori dashboard, mis vastab kolmele küsimusele:
 | [`rollD_KPId.png`](images/rollD_KPId.png) | KPI-d: kogutulu, kliendid ja keskmine tellimus (AOV) |
 | [`rollD_kasv.png`](images/rollD_kasv.png) | Aastate järgi kasv (2023, 2024, 2025 märtsini) |
 | [`rollD_müügitulu_trend.png`](images/rollD_müügitulu_trend.png) | Müügitulu trend kuude lõikes |
+| [`rollD_dashboard.png`](images/rollD_dashboard.png) | Roll D dashboard |
+| [`rollD_investori_koondvaade.png`](images/rollD_investori_koondvaade.png) | Investori koondvaade |
 
 ## Peamised leiud - Roll D: Investor (koondvaade) + juhtroll
 
