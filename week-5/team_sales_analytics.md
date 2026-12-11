@@ -43,7 +43,7 @@ Eesmärk on luua üks investori dashboard, mis vastab kolmele küsimusele:
 - Kanalid: pood on kolme kaupluse (Tallinn, Tartu, Pärnu) summa. Tallinn üksi (1,09 M) on veidi suurem kui online (1,01 M).
 - Kasvu allikas. Kasv tuli tehingute arvu kasvust, mitte suuremast ostukorvist:
 | Näitaja | 2023 | 2024 | Muutus |
-|---|---:|---:|---:|
+|---|---|---|---|
 | Müügitulu | 1 234 759 EUR | 1 470 358 EUR | +19,1% |
 | Tehinguid | 4 274 | 5 137 | +20,2% |
 | Unikaalseid kliente | 1 755 | 2 113 | +20,4% |
