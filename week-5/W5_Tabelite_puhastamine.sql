@@ -1,5 +1,5 @@
 -- ============================================================
--- Customers ja products tabelite puhastamine
+-- Customers tabeli puhastamine
 -- ============================================================
 -- CUSTOMERS tabeli puhastamine
 -- Ees- ja perenimede kombinatsioonide arvu kontroll
@@ -14,5 +14,3 @@ UPDATE customers
 SET
     first_name = INITCAP(TRIM(first_name)),
     last_name = INITCAP(TRIM(last_name));
-
--- PRODUCTS tabeli puhastamine

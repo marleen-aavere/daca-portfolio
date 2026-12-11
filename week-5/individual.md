@@ -13,7 +13,7 @@
 - NotebookLM märkmikku "DACA Õppematerjalid" lisatud 2 RAG faili juurde, mille abil ühendasin Power BI ja Supabase omavahel (PostgreSQL connector)
 - Power BI's kontrollisin andmete õigsust Data View's ja veergude tüüpe (Data type: Date, Decimal Number jne)
 - 3 esimest diagrammi Power BI's: joondiagramm (müügitrendid: kas me kasvame?), tulpdiagramm (top tooted: mis tooted müüvad?), sektordiagramm (müük linnade kaupa: kust tulevad kliendid?) ja lisasin 2 slicerit (asukoht ja kuupäev) [`W5_dashboard.png`](images/W5_dashboard.png)
-- Puhastasin products ja customers tabelid Supabase'is [`W5_Tabelite_puhastamine.sql`](W5_Tabelite_puhastamine.sql)
+- Puhastasin customers tabeli Supabase'is [`W5_Tabelite_puhastamine.sql`](W5_Tabelite_puhastamine.sql)
 - Õppisin diagrammitüüpe: kuidas valida õige graafik õigele küsimusele (5 tüüpi); dashboard'i disaini: kuidas paigutada elemendid nii, et silm liiguks õigesse kohta; filtrite ja interaktiivsuse loogikat: kuidas muuta üks dashboard mitmeks vaateks; kuidas kujundada terviklik investori dashboard'i kavand
 - Viis diagrammitüüpi
 
@@ -60,7 +60,7 @@
 | Keskmine tellimus (AOV) | 287,56 EUR |
 | Kasv 2024 vs 2023 | +19,1% (1,23 M → 1,47 M EUR) |
 
-- Soovitus investorile: kasvatada online-müüki, mis on juba Tallinna poega peaaegu samal tasemel, ja toetada Tartu ning Pärnu kasvu.
+- Soovitus investorile: kasvatada online-müüki, mis on juba Tallinna poega peaaegu samal tasemel, ja toetada Tartu ning Pärnu kasvu. Samuti, saada kõik registreerunud kliendid ostma.
 
 Päringud: [`W5_Grupitöö.sql`](W5_Grupitöö.sql); [`rollD_investori_koondvaade.png`](images/rollD_investori_koondvaade.png); [`rollD_dashboard.png`](images/rollD_dashboard.png)
 

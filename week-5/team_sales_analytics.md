@@ -108,19 +108,6 @@ Kasv periood = "2024 vs 2023"
 
 Kasv värv = IF([Kasv %] >= 0, "#2E7D32", "#C62828")
 
-### Müügitabeli arvutatud veerg (public sales)
-Kauplus =
-VAR Asukoht = LOWER(TRIM('public sales'[store_location]))
-RETURN
-    SWITCH(
-        TRUE(),
-        ISBLANK('public sales'[store_location]) || Asukoht = "", "Online",
-        CONTAINSSTRING(Asukoht, "tallinn"), "Tallinn",
-        CONTAINSSTRING(Asukoht, "tartu"), "Tartu",
-        CONTAINSSTRING(Asukoht, "pärnu") || CONTAINSSTRING(Asukoht, "parnu"), "Pärnu",
-        "Online"
-    )
-
 ## Teostatud analüüs
 - 3–4 KPI kaarti: kogutulu, klientide arv, keskmine tellimus (AOV) ja aastane kasv % ning 1 ülevaatlik diagramm, nt tulu trend [`rollD_dashboard.png`](images/rollD_dashboard.png)
 - Andmed tulevad tabelitest sales ja customers.
@@ -129,7 +116,7 @@ RETURN
 
 ## Soovitused
 
-Soovitus investorile: kasvatada online-müüki, mis on juba Tallinna poega peaaegu samal tasemel, ja toetada Tartu ning Pärnu kasvu.
+Soovitus investorile: kasvatada online-müüki, mis on juba Tallinna poega peaaegu samal tasemel, ja toetada Tartu ning Pärnu kasvu. Samuti, saada kõik registreerunud kliendid ostma.
 
 ## AI kasutamine
 Kasutasin eelnevalt Notebook LM-I lisatud 2 RAG faili Supabase ja Power BI ühendamiseks. Kasutasin Claude'i Power BI mõõdikute (DAX) ja visuaalide seadistamisel, kuna minu jaoks on Power BI uus ja soovisin katsetada erinevaid lahendusi. 
