@@ -63,15 +63,20 @@ Slicerid töötavad: [`slicer_Pärnu.png`](images/slicer_Pärnu.png), [`slicer_T
 
 - Roll A: Tallinna kaupluse andmelugu ja interaktiivne dashboard
 
-- **Andmelugu**: Tallinn on UrbanStyle'i peakontor ja suurim kauplus, mis tõi 2023-2024 1,09M € käivet 3 801 tellimusest ning kasvas 2024. aastal +11% võrreldes 2023-ga. Kasv ei ole aga ühtlane: detsember 2024 tõusis ~64K €-ni (~+40% vs 2023), samas kui veebruaris langes käive ~30K €-ni ja septembris tuli mõlemal aastal tugev langus. Müük ei toetu ühele tootele, sest TOP 5 toote käive on peaaegu võrdne (9,3K–10,5K €), ning ligi 40% klientidest pole lojaalsustaset määratud, mistõttu on neid raske sihitult kampaaniatega kõnetada. Soovitame valmistada jõulukampaania ette novembriks, katta veebruari ja septembri madalseisud eraldi kampaaniatega, täiendada tasemeta klientide andmeid ja kutsuda nad lojaalsusprogrammi.
+- **Andmelugu**: 
+Tallinn on meie suurim kauplus. 2023–2024 kogukäive oli 1,09 miljonit eurot, mis kasvas 2024. aastal 11% . Tellimusi oli selle perioodi jooksul 3 801 ja keskmise tellimuse väärtus 287 eurot.
+Kasv ei ole aga ühtlane. Joondiagrammilt on näha, et detsember 2024 oli kogu perioodi tugevaim kuu, umbes 40% kõrgem kui aasta varem. Tõenäoliselt on põhjuseks jõulumüük.. Soovitus on jätkata jõulueelsete kampaaniatega ja samuti varuda kaupa piisavalt.
+Nõrgim kuu on veebruar. Veebruaris jääb müük mõlemal aastal alla keskmise (mis on 42 000 €). Arvatavasti on tegemist madalhooajaga ja soovitus on tugevdada veebruari kuud kampaaniatega, näiteks kategooriapõhiste pakkumistega (-20% talvekaupadele, osta 2 ja kolmas tasuta)
+Tulpdiagrammilt on näha, et Müük ei toetu ainult ühele tootele. TOP 5 toodet on käibelt peaaegu võrdsed ja annavad kokku vaid umbes 4,5% Tallinna käibest. Soovitus on mitte keskenduda kampaaniates ainult TOP 5-le, vaid juhtida kogu sortimenti ja kampaaniaid kategooria tasemel ning näiteks kasutada ristmüüki, et kasvatada keskmise tellimuse suurust (Klient ostab jalanõud → pakud sokke lisaks juurde)
+Sektordiagrammilt on näha, et ligi 40% klientidest (713 kliendist 1 789-st) on lojaalsustasemeta ja me ei tea nende kohta piisavalt, mistõttu on neid raske sihipäraselt kampaaniatega kõnetada. Ettepanek on täiendada tasemeta klientide andmeid ja kutsuda nad lojaalsusprogammi pakkudes liitumiseks konkreetset hüve, nt liitumissoodustus -10%, sünnipäevasoodustus, eripakkumised.
 
 - **Juhtide kokkuvõte – Tallinn**
-1) Käive: 1,09M €, 3 801 tellimust, keskmine tellimus 287,31 €; kasv +11% vs 2023.
-2) Tipp: detsember 2024 oli tugevaim kuu (~64K €, ~+40% vs 2023), tõenäoliselt jõulumüük.
-3) Madalseisud: veebruar 2023 (~30K €) ja september mõlemal aastal, hooajalised langused; keskmine kuukäive on ~42K €.
-4) Tooted: TOP 5 toote käive on 9,3K–10,5K €, ükski toode ei domineeri.
-5) Kliendid: lojaalsustasemete järgi on määramata 39,8%, hõbe 22,6%, kuld 19,9% ja pronks 17,6% klientidest.
-6) Soovitus: planeeri jõulukampaania novembriks, lisa talve- ja sügiskampaaniad, täienda tasemeta klientide andmeid ja kutsu nad lojaalsusprogrammi.
+1) Käive: Tallinn tõi 2023–2024 kokku **1,09 M €** ja kasvas 2024. aastal **+11%** võrreldes 2023. aastaga. Tellimusi oli 3 801, keskmine tellimus 287 €.
+2) Tipp: detsember 2024 oli perioodi tugevaim kuu (**~64 K €, +40% vs 2023**), tõenäoliselt jõulumüügi tõttu.
+3) Madalseis: veebruar 2023 ja 2024 (**~30 K € ja ~31 K €**) ning mõlemal aastal jäävad alla keskmise kuukäibe (**~42 K €**).
+4) Tooted: TOP 5 annavad kokku **~49 K €**, mis on vaid **~4,5%** Tallinna käibest, ükski toode ei domineeri.
+5) Kliendid: **~40%** klientidest (713 kliendist 1 789-st) on lojaalsustasemeta.
+6) Soovitus: jätkata jõulueelse kampaaniaga ja varuda piisavalt kaupa, katta veebruari ja septembri madalseisud kategooriapõhiste kampaaniatega, juhtida sortimenti kategooria tasemel ning täiendada tasemeta klientide andmeid ja kutsuda nad lojaalsusprogrammi hüvedega.
 
 ## Mida ma õppisin?
 
