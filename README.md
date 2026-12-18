@@ -42,6 +42,7 @@ See repositoorium sisaldab minu DACA õppeprojekte ja portfooliot.
 - Õige diagrammitüübi valimine iga äriküsimuse jaoks (joon-, tulp-, sektor-, hajuvusdiagramm, KPI kaart)
 - Dashboard'i paigutuse kavandamine, mis järgib visuaalset hierarhiat ja Z/F-mustrit
 - Filtrite ja interaktiivsuse loogika planeerimine, mis muudab staatilise dashboard'i dünaamiliseks
+- Andmelugude jutustamine: annotatsioon
 
 ### Week 7-8: Python
 - (tulemas...)
