@@ -17,8 +17,8 @@ Eesmärk on luua Tallinna kaupluse interaktiivne dashboard (filter `store_locati
 
 | Fail | Sisu |
 | --- | --- |
-| [`UrbanStyle_Tallinn_kauplus_dashboard.png`](images/Urbanstyle_Tallinn_kauplus_dashboard.png) | Roll D Tallinna dashboard png |
-| [`UrbanStyle_Tallinn_kauplus_dashboard.pdf`](Urbanstyle_Tallinna_kauplus_dashboard.pdf) | Roll D Tallinna dashboard pdf |
+| [`UrbanStyle_Tallinn_kauplus_dashboard.png`](images/UrbanStyle_Tallinn_kauplus_dashboard.png) | Roll D Tallinna dashboard png |
+| [`UrbanStyle_Tallinn_kauplus_dashboard.pdf`](UrbanStyle_Tallinn_kauplus_dashboard.pdf) | Roll D Tallinna dashboard pdf |
 
 ## Peamised leiud - Roll A: Tallinn
 - Tallinn tõi **1,09M €** käivet 3 801 tellimusest, keskmine tellimus on 287,31 € ja käive kasvas 2024. aastal **+11%** võrreldes 2023-ga.
